@@ -1,0 +1,2 @@
+# qt_Player
+FFplay二次开发内嵌Qt_FFMpeg_播放器_支持在线直播以及本地录像播放
