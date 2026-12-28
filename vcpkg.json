@@ -1,0 +1,13 @@
+{
+  "name": "ffplayqt",
+  "version": "0.1.0",
+  "dependencies": [
+    {
+      "name": "ffmpeg",
+      "features": [
+        "network"
+      ]
+    },
+    "spdlog"
+  ]
+}
